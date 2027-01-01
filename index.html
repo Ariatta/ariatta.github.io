@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ariatta portfolio</title>
+<meta name="description" content="Portfolio de Ariatta, ingeniero informático: mods, plugins y efectos visuales para Minecraft, y sistemas web que manejan pagos.">
+<meta property="og:title" content="Ariatta portfolio">
+<meta property="og:description" content="Mods, plugins y efectos visuales para Minecraft, y sistemas web que manejan pagos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ariatta.github.io/">
+<meta property="og:image" content="https://ariatta.github.io/img/portada.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Host+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="verde" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="240" y2="180" spreadMethod="reflect"><stop offset="0" stop-color="#1a5630"/><stop offset=".55" stop-color="#28703f"/><stop offset=".8" stop-color="#5aa876"/><stop offset="1" stop-color="#28703f"/></linearGradient>
+</defs></svg>
+<header><nav class="wrap" aria-label="Principal">
+  <a class="me" href="#inicio">Ariatta</a>
+  <a href="#proyectos">Proyectos</a>
+  <a class="opt" href="#stack">Stack</a>
+  <a href="#contacto">Contacto</a>
+  <button id="idioma" type="button"></button>
+</nav></header>
+
+<div id="pagina">
+<svg id="surco" class="surco" aria-hidden="true"></svg>
+<main id="home">
+  <section id="inicio"><div class="wrap">
+    <div class="hi">
+      <h1>Ariatta</h1>
+      <p class="lead">Ingeniero informático. Hago mods, plugins y efectos visuales para Minecraft, y sistemas web que manejan pagos.</p>
+      <div class="cta"><a class="btn" href="#proyectos">Ver proyectos</a><a class="btn ghost" href="https://github.com/Ariatta">GitHub</a></div>
+    </div>
+    <div class="fig" id="fig-home" role="img" aria-label="Logo: una A con forma de bufanda, hecha de hilos de metal"></div>
+    <ul class="usa" aria-label="Tecnologías principales"><li>Java</li><li>Paper</li><li>NeoForge</li><li>Node.js</li></ul>
+  </div></section>
+
+  <section id="proyectos"><div class="wrap">
+    <div class="top"><h2>Proyectos</h2><div class="tabs" role="group" aria-label="Filtrar por tipo"></div></div>
+    <div class="shelf" aria-live="polite"></div>
+  </div></section>
+
+  <section id="stack"><div class="wrap">
+    <h2>Con qué trabajo</h2>
+    <dl class="rows">
+      <div><dt>Lenguajes</dt><dd><ul class="chips"><li>Java</li><li>Python</li><li>C</li><li>C++</li><li>Rust</li></ul></dd></div>
+      <div><dt>Herramientas</dt><dd><ul class="chips"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul></dd></div>
+      <div><dt>Minecraft</dt><dd>Plugins con la API de Paper y mods con NeoForge y Fabric: comandos con Brigadier, red, render, scripts en Lua y builds con Gradle.</dd></div>
+      <div><dt>Shaders</dt><dd>Efectos en GLSL para Minecraft: humo con fluidos, fuego, domos y auras, pensados para PCs modestas.</dd></div>
+      <div><dt>Servidores web</dt><dd>Node.js sin framework, con actualizaciones en tiempo real y tests en su propio runner.</dd></div>
+      <div><dt>Pagos</dt><dd>PayPal, Mercado Pago y Stripe: órdenes, webhooks con firma verificada, reembolsos parciales y varias monedas.</dd></div>
+      <div><dt>Streaming</dt><dd>Overlays transparentes para OBS, con barra de progreso, avisos animados y créditos.</dd></div>
+    </dl>
+  </div></section>
+</main>
+
+<main id="ficha" hidden></main>
+
+<section id="contacto"><div class="wrap">
+  <h2>¿Tenés un servidor, un evento o una idea?</h2>
+  <p>Mirá lo que estoy haciendo y escribime por GitHub.</p>
+  <a class="btn" href="https://github.com/Ariatta">github.com/Ariatta</a>
+  <footer><span>© 2026 Ariatta</span><a href="#inicio">Volver al inicio</a></footer>
+</div></section>
+
+</div>
+
+<script src="proyectos.js"></script>
+<script src="ingles.js"></script>
+<script src="surco.js"></script>
+<script src="a.js"></script>
+<script src="neon.js"></script>
+<script src="demos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
